@@ -1,0 +1,39 @@
+*{
+ padding: 0;
+ margin: 0;
+ width: 100%;
+ height: 100%;
+}
+
+.modal {
+  display: flex;
+  flex-direction: row;
+  height: 100%;
+  width: 100%;
+  position: absolute;
+  z-index: 1;
+}
+
+.modal-left, modal-right {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+
+.modal-left {
+  background-color: wheat;
+}
+
+.real_ui {
+  background-color: black;
+  z-index: 0;
+  height: 100%;
+  width: 100%;
+}
+
+.button1 {
+  background-color: aqua;
+  width: 50%;
+}
